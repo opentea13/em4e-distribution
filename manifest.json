@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "1.0.0",
-  "status": "development",
+  "status": "ready",
   "minecraft": "26.1.2",
   "loader": "neoforge",
   "loaderVersion": "26.1.2.130",
