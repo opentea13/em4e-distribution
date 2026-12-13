@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "status": "development",
   "minecraft": "26.1.2",
   "loader": "neoforge",
-  "files": []
+  "loaderVersion": "26.1.2.130",
+  "pack": {
+    "url": "https://github.com/opentea13/em4e-distribution/releases/download/v1.0.0/em4e-1.0.0.mrpack",
+    "size": 345962193,
+    "sha256": "4267dcb39588ee191d3c977ad56eb37af28b7b770dc37cff231328ed339a950a"
+  }
 }
