@@ -9,5 +9,45 @@
     "url": "https://github.com/opentea13/em4e-distribution/releases/download/v1.0.0/em4e-1.0.0.mrpack",
     "size": 345962193,
     "sha256": "4267dcb39588ee191d3c977ad56eb37af28b7b770dc37cff231328ed339a950a"
-  }
+  },
+  "archives": [
+    {
+      "name": "mods.zip",
+      "size": 667201652,
+      "sha256": "b2a8eb80e2c565eba79d0fd9785b79d101a405d5a616ada623000e652512d55f",
+      "url": "https://github.com/opentea13/em4e-distribution/releases/download/v1.0.0/mods.zip",
+      "roots": [
+        "mods"
+      ]
+    },
+    {
+      "name": "config.zip",
+      "size": 16233523,
+      "sha256": "8df4943ddbb4454e862abba580ed453c4f45e89602eec75dfa85512895e40648",
+      "url": "https://github.com/opentea13/em4e-distribution/releases/download/v1.0.0/config.zip",
+      "roots": [
+        "config",
+        "defaultconfigs",
+        "fancymenu_data"
+      ]
+    },
+    {
+      "name": "resourcepacks.zip",
+      "size": 21458369,
+      "sha256": "651a9d7d11c1147b813ef94c9fdf517dbe782c9109051d4695e40aded0209b07",
+      "url": "https://github.com/opentea13/em4e-distribution/releases/download/v1.0.0/resourcepacks.zip",
+      "roots": [
+        "resourcepacks"
+      ]
+    },
+    {
+      "name": "shaderpacks.zip",
+      "size": 8217008,
+      "sha256": "4cb1928f393160392752e0a059e50c372d950e60e3bd93aff404f8bf091d066d",
+      "url": "https://github.com/opentea13/em4e-distribution/releases/download/v1.0.0/shaderpacks.zip",
+      "roots": [
+        "shaderpacks"
+      ]
+    }
+  ]
 }
